@@ -1,24 +1,24 @@
 # 小酷助理 🤖
 
-简介：小酷助理是一款支持语音输入、打电话、日历联动等功能的应用，需完成安装与基础配置后使用。以下是详细的操作指南，推荐按顺序执行步骤。
+简介：小酷助理是`ColorEcosystem`的个人助理安卓客户端应用，可以通过文本/语音与个人助理对话，支持打电话、日历等端侧工具调用。需完成安装与基础配置后使用，以下是详细的操作指南，推荐按顺序执行步骤。
 
 ## 一、快速开始
 
 ### 1.安装小酷助理
 选择以下任一方式完成安装，推荐使用方式一，确保安装稳定性。
  - #### 方式一：通过ADB安装(推荐)
-   1.点击下载  [superAssistant.apk](https://developer.android.com/tools/releases/platform-tools#downloads)。
+   1.在电脑上点击下载Releases中的SuperAssistant_{VERSION}.apk安装包。
 
    2.下载adb工具, 请点击 [这里](https://developer.android.com/tools/releases/platform-tools#downloads)。
 
    3.打开电脑终端/命令提示符，进入 APK 所在文件夹，执行以下命令：
- ```
-adb install  superAssistant.apk
+```
+adb install SuperAssistant_{VERSION}.apk
 ```
 出现 “Success” 提示即安装完成。
 
  - #### 方式二：端侧直接安装
-   1.在手机上直接下载 [superAssistant.apk](https://developer.android.com/tools/releases/platform-tools#downloads)。
+   1.在手机上直接下载Releases中的SuperAssistant_{VERSION}.apk安装包。
 
    2.打开手机文件管理器，找到下载的 APK 文件并点击。
 
@@ -58,8 +58,7 @@ adb install  superAssistant.apk
     "ttsKeyAlgorithmHmacSha256key": "文字转语音的256编码",
     "ttsCallerPackageName": "文字转语音的ckageName"
   }
-
-   ```
+  ```
 
  - ##### 密钥说明:
    1.asr 开头：语音转文字功能相关配置。
@@ -69,12 +68,12 @@ adb install  superAssistant.apk
 
  - ##### 传输文件到手机，二选一即可
    1.通过 ADB：手机连接电脑，执行命令：
- ```
- adb push ~/Downloads/config.json /sdcard/Android/data/research.tongtailab.superassistant/files/
+```
+adb push ~/Downloads/config.json /sdcard/Android/data/research.tongtailab.superassistant/files/
 ```
    2.通过 Windows 资源管理器：手机连接电脑并设置为 “文件传输” 模式，手动将 config.json 复制到路径：
- ```
- /sdcard/Android/data/research.tongtailab.superassistant/files/
+```
+/sdcard/Android/data/research.tongtailab.superassistant/files/
 ```
 
 ## 二、端侧相关初始化配置
